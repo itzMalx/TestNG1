@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="6" failed="0" skipped="3">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-22T14:33:54 IST" name="Default suite" finished-at="2026-04-22T14:35:19 IST" duration-ms="84459">
+    <groups>
+    </groups>
+    <test started-at="2026-04-22T14:33:54 IST" name="Default test" finished-at="2026-04-22T14:35:19 IST" duration-ms="84459">
+      <class name="com.test.TutorialsNinjaTest">
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:33:58 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:13 IST" duration-ms="15540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:33:58 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:14 IST" duration-ms="15729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:33:58 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:13 IST" duration-ms="15516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="validLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:13 IST" name="validLoginTest" data-provider="tutorialsninjadata" finished-at="2026-04-22T14:34:13 IST" duration-ms="32" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping invalid data]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping invalid data
+at com.test.TutorialsNinjaTest.validLoginTest(TutorialsNinjaTest.java:22)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method signature="validLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:13 IST" name="validLoginTest" data-provider="tutorialsninjadata" finished-at="2026-04-22T14:34:22 IST" duration-ms="8508" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[malu@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:14 IST" name="AfterMethod" finished-at="2026-04-22T14:34:24 IST" duration-ms="10336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method signature="validLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:14 IST" name="validLoginTest" data-provider="tutorialsninjadata" finished-at="2026-04-22T14:34:14 IST" duration-ms="6" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4321.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping invalid data]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping invalid data
+at com.test.TutorialsNinjaTest.validLoginTest(TutorialsNinjaTest.java:22)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:14 IST" name="AfterMethod" finished-at="2026-04-22T14:34:24 IST" duration-ms="9931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:22 IST" name="AfterMethod" finished-at="2026-04-22T14:34:24 IST" duration-ms="1829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:24 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:36 IST" duration-ms="12128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:24 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:36 IST" duration-ms="11504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:24 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:29 IST" duration-ms="4788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:29 IST" name="invalidLoginTest" data-provider="tutorialsninjadata" finished-at="2026-04-22T14:34:29 IST" duration-ms="20" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[malu@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping valid data]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping valid data
+at com.test.TutorialsNinjaTest.invalidLoginTest(TutorialsNinjaTest.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:29 IST" name="AfterMethod" finished-at="2026-04-22T14:34:45 IST" duration-ms="16414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:36 IST" name="invalidLoginTest" data-provider="tutorialsninjadata" finished-at="2026-04-22T14:34:47 IST" duration-ms="11039" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4321.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:36 IST" name="invalidLoginTest" data-provider="tutorialsninjadata" finished-at="2026-04-22T14:34:50 IST" duration-ms="14042" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:47 IST" name="AfterMethod" finished-at="2026-04-22T14:34:51 IST" duration-ms="4609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:50 IST" name="AfterMethod" finished-at="2026-04-22T14:34:53 IST" duration-ms="2508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:53 IST" name="BeforeMethod" finished-at="2026-04-22T14:34:57 IST" duration-ms="3791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="searchProduct(java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:34:57 IST" name="searchProduct" data-provider="searchData" finished-at="2026-04-22T14:35:01 IST" depends-on-methods="com.test.TutorialsNinjaTest.validLoginTest" duration-ms="4209" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[iPhone]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:01 IST" name="AfterMethod" finished-at="2026-04-22T14:35:02 IST" duration-ms="989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:02 IST" name="BeforeMethod" finished-at="2026-04-22T14:35:06 IST" duration-ms="3608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="searchProduct(java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:06 IST" name="searchProduct" data-provider="searchData" finished-at="2026-04-22T14:35:09 IST" depends-on-methods="com.test.TutorialsNinjaTest.validLoginTest" duration-ms="3670" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Macbook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:09 IST" name="AfterMethod" finished-at="2026-04-22T14:35:11 IST" duration-ms="1572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:11 IST" name="BeforeMethod" finished-at="2026-04-22T14:35:14 IST" duration-ms="3161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="searchProduct(java.lang.String)[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:14 IST" name="searchProduct" data-provider="searchData" finished-at="2026-04-22T14:35:18 IST" depends-on-methods="com.test.TutorialsNinjaTest.validLoginTest" duration-ms="4049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Samsung]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.test.TutorialsNinjaTest@36fc695d]" started-at="2026-04-22T14:35:18 IST" name="AfterMethod" finished-at="2026-04-22T14:35:19 IST" duration-ms="705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+      </class> <!-- com.test.TutorialsNinjaTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
